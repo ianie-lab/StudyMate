@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: StudyMate
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3307/study_mate
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  mvc:
+    view:
+      prefix: /WEB-INF/views/
+      suffix: .jsp
+
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.ian.memberboard.domain, com.ian.memberboard.dto
